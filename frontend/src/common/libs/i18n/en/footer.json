@@ -1,0 +1,32 @@
+{
+  "brand": "Eagle Cinema",
+  "tagline": "BE HAPPY, BE A STAR",
+  "language": {
+    "label": "Language"
+  },
+  "sections": {
+    "account": {
+      "title": "ACCOUNT",
+      "login": "Sign in",
+      "register": "Sign up"
+    },
+    "watch": {
+      "title": "WATCH",
+      "now": "Now showing",
+      "coming": "Coming soon",
+      "all": "All movies"
+    },
+    "about": {
+      "title": "ABOUT THEATER",
+      "intro": "About"
+    },
+    "theaters": {
+      "title": "THEATER SYSTEM",
+      "sample1": "Eagle My Thuy",
+      "sample2": "Eagle Da Lat 2 (Lam Dong)",
+      "sample3": "Eagle My Tho (Dong Thap 10)"
+    }
+  },
+  "copyright": "© 2025 Eagle Cinema. All rights reserved.",
+  "credit": "Designed & Developed by Tran Nhat Nam, Nguyen Thanh Nam"
+}

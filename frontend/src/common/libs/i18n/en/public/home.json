@@ -1,0 +1,39 @@
+{
+  "title": "Home",
+  "quickBooking": {
+    "title": "QUICK BOOKING",
+    "placeholders": {
+      "theater": "Select Theater",
+      "movie": "Select Movie",
+      "date": "Select Date",
+      "showtime": "Select Showtime"
+    },
+    "cta": "BOOK NOW"
+  },
+  "nowShowing": {
+    "title": "NOW SHOWING",
+    "seeMore": "See more"
+  },
+  "comingSoon": {
+    "title": "COMING SOON",
+    "seeMore": "See more"
+  },
+  "units": { "minute": "min" },
+  "movieCard": {
+    "release": "Release: {{date}}",
+    "watchTrailer": "Watch trailer",
+    "noTrailer": "No trailer yet",
+    "book": "Book tickets",
+    "stopped": "No longer showing"
+  },
+  "messages": {
+    "noMovies": "No movies available.",
+    "loading": "Loading…"
+  },
+  "errors": {
+    "selectTheater": "Please select a theater.",
+    "selectMovie": "Please select a movie.",
+    "selectDate": "Please select a date.",
+    "selectShowtime": "Please select a showtime."
+  }
+}

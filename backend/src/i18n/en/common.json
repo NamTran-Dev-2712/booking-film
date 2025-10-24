@@ -1,0 +1,23 @@
+{
+  "FETCH_ALL_SUCCESS": "Fetched all {{resource}} successfully",
+  "FETCH_BY_ID_SUCCESS": "Fetched {{resource}} by ID successfully",
+  "FETCH_BY_SLUG_SUCCESS": "Fetched {{resource}} by slug successfully",
+  "CREATE_SUCCESS": "Created {{resource}} successfully",
+  "UPDATE_SUCCESS": "Updated {{resource}} successfully",
+  "DELETE_SUCCESS": "Deleted {{resource}} successfully",
+  "STATUS_UPDATED": "Updated {{resource}} status successfully",
+  "NOT_FOUND": "{{resource}} not found",
+  "FORBIDDEN": "You do not have permission to perform this action",
+  "UNAUTHORIZED": "Authentication required",
+  "INVALIDLOGIN": "Invalid username or password",
+  "REFRESH_TOKEN_INVALID": "Refresh token is invalid or expired. Please log in again.",
+  "VALIDATION_ERROR": "Invalid data provided",
+  "SERVER_ERROR": "An unexpected error occurred. Please try again later",
+  "DUPLICATE": "{{resource}} already exists",
+  "BAD_REQUEST": "Invalid request",
+  "NO_CONTENT": "No {{resource}} available",
+  "FETCH_ERROR": "Failed to fetch {{resource}}",
+  "CREATE_ERROR": "Failed to create {{resource}}",
+  "UPDATE_ERROR": "Failed to update {{resource}}",
+  "DELETE_ERROR": "Failed to delete {{resource}}"
+}

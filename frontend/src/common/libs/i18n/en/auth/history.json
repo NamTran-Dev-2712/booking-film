@@ -1,0 +1,63 @@
+{
+  "history": {
+    "title": "Transaction History",
+    "subtitle": "Track your ticket orders and payments",
+    "transaction_count": "Total Orders:",
+    "empty_title": "No Transactions Yet",
+    "empty_message": "Your orders will appear here.",
+    "status_success": "SUCCESS",
+    "movie_info": {
+      "order_code_label": "ORDER CODE",
+      "movie_label": "Movie:",
+      "screening_date_label": "Screening Date:",
+      "screening_time_label": "Showtime:",
+      "cinema_label": "Cinema:",
+      "ticket_count_label": "No. of Tickets",
+      "total_amount_label": "Total Amount",
+      "go_to_details_button": "DETAILS →"
+    },
+    "common_notes": {
+      "qr_instruction_1": "• Please keep the QR intact; do not fold or cover it.",
+      "qr_instruction_2": "• Arrive 10 minutes early for convenient ticket checking."
+    }
+  },
+  "order_details": {
+    "order_code_label": "Order Code",
+    "copy_button": "Copy",
+    "copied": "Copied",
+    "show_qr_button": "Download QR Image",
+    "open_in_new_tab_button": "Open Image in New Tab",
+
+    "showtime_label": "Time",
+    "theater_room_label": "Projection Room",
+    "seat_count_label": "No. of Tickets",
+    "ticket_type_label": "Ticket Type",
+    "seat_type_label": "Seat Type",
+    "seat_number_label": "Seat Number",
+    "no_tickets": "— No tickets —",
+
+    "ticket_details_title": "Ticket Details",
+    "total_tickets_label": "Total Tickets",
+
+    "food_beverage_details_title": "Snacks/Drinks Details",
+    "no_food_beverage": "— No snacks/drinks —",
+    "total_food_beverage_label": "Total Snacks/Drinks",
+    "snack_unit_price_prefix": "(unit price {{unitPrice}})",
+
+    "total_price_label": "TOTAL PRICE",
+    "seat_type_single": "SINGLE",
+    "ticket_type_2d": "TWO_D_MOVIE"
+  },
+  "qr_page": {
+    "title": "Movie Ticket QR",
+    "instruction": "Present this code at the ticket counter",
+    "reload_qr": "• Reload QR",
+    "movie_title_suffix": "(T16)",
+
+    "qr_status_created": "Order Created",
+    "no_order_code": "No Order Code available",
+    "qr_alt_text": "Movie Ticket QR Code",
+    "error_title": "Could not load QR",
+    "error_message": "Please try reloading the page or check your connection."
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "title": "Trang chủ",
+  "quickBooking": {
+    "title": "ĐẶT VÉ NHANH",
+    "placeholders": {
+      "theater": "Chọn Rạp",
+      "movie": "Chọn Phim",
+      "date": "Chọn Ngày",
+      "showtime": "Chọn Suất"
+    },
+    "cta": "ĐẶT NGAY"
+  },
+  "nowShowing": {
+    "title": "PHIM ĐANG CHIẾU",
+    "seeMore": "Xem thêm"
+  },
+  "comingSoon": {
+    "title": "PHIM SẮP CHIẾU",
+    "seeMore": "Xem thêm"
+  },
+  "units": { "minute": "phút" },
+  "movieCard": {
+    "release": "Khởi chiếu: {{date}}",
+    "watchTrailer": "Xem trailer",
+    "noTrailer": "Chưa có trailer",
+    "book": "Đặt vé",
+    "stopped": "Đã ngừng chiếu"
+  },
+  "messages": {
+    "noMovies": "Hiện chưa có phim phù hợp.",
+    "loading": "Đang tải dữ liệu…"
+  },
+  "errors": {
+    "selectTheater": "Vui lòng chọn rạp.",
+    "selectMovie": "Vui lòng chọn phim.",
+    "selectDate": "Vui lòng chọn ngày.",
+    "selectShowtime": "Vui lòng chọn suất chiếu."
+  }
+}

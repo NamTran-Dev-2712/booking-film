@@ -1,0 +1,45 @@
+{
+  "brand": "Eagle Cinema",
+  "subtitle": "Booking Web",
+  "searchPlaceholder": "Search movies, theaters...",
+  "nav": {
+    "movies": "Movies",
+    "actors": "Actors",
+    "directors": "Directors",
+    "about": "About",
+    "showtimes": "Showtimes"
+  },
+  "quick": {
+    "pickCinema": "Pick cinema",
+    "showtimes": "Showtimes",
+    "bookNow": "BOOK NOW"
+  },
+  "user": {
+    "login": "Login",
+    "register": "Register"
+  },
+  "userMenu": {
+    "open": "Open account menu",
+    "profile": "Profile",
+    "history": "History",
+    "logout": "Logout"
+  },
+  "language": {
+    "label": "English",
+    "switch": "Switch language"
+  },
+  "bottomBar": {
+    "showtimes": "Showtimes",
+    "movies": "Movies",
+    "account": "Account",
+    "login": "Login"
+  },
+  "mobile": {
+    "pickCinema": "Pick Cinema",
+    "noCinema": "No cinemas",
+    "menuTitle": "🎬 Menu",
+    "functions": "Functions",
+    "logout": "Log out",
+    "openMenuAria": "Open menu"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "Lịch chiếu",
+  "steps": {
+    "day": "1. Ngày",
+    "movie": "2. Phim",
+    "cinema": "3. Rạp"
+  },
+  "select": {
+    "today": "Hôm nay",
+    "chooseDay": "Chọn ngày",
+    "chooseMovie": "Chọn Phim",
+    "chooseCinema": "Chọn Rạp"
+  },
+  "empty": {
+    "noShowtime": "Chưa có xuất chiếu",
+    "noResult": "Không có lịch chiếu phù hợp."
+  },
+  "movieCard": {
+    "genres": "Thể loại",
+    "duration": "{{minutes}} phút",
+    "country": "{{country}}",
+    "subtitleType": {
+      "dubbing": "Lồng tiếng",
+      "sub": "Vietsub",
+      "raw": "Nguyên bản"
+    },
+    "age": "Độ tuổi: {{age}}+"
+  },
+  "list": {
+    "seeAll": "Xem tất cả lịch chiếu",
+    "collapse": "Thu gọn"
+  },
+  "theater": {
+    "brandPrefix": "Eagle Cinema",
+    "showtime": "Suất chiếu",
+    "address": "{{address}}"
+  },
+  "chips": {
+    "today": "Hôm nay"
+  },
+  "misc": {
+    "time": "{{time}}",
+    "date": "{{date}}",
+    "province": "{{province}}"
+  },
+  "filter": {
+    "step": { "date": "1. Ngày", "movie": "2. Phim", "cinema": "3. Rạp" },
+    "placeholder": { "date": "Chọn Ngày", "movie": "Chọn Phim", "cinema": "Chọn Rạp" },
+    "today": "Hôm nay"
+  },
+  "card": {
+    "posterAlt": "Poster {{title}}",
+    "minute": "phút",
+    "noShowtime": "Chưa có suất chiếu",
+    "showtimeLabel": "Suất chiếu"
+  }
+}

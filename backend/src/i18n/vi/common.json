@@ -1,0 +1,23 @@
+{
+  "FETCH_ALL_SUCCESS": "Lấy danh sách {{resource}} thành công",
+  "FETCH_BY_ID_SUCCESS": "Lấy {{resource}} theo ID thành công",
+  "FETCH_BY_SLUG_SUCCESS": "Lấy {{resource}} theo slug thành công",
+  "CREATE_SUCCESS": "Tạo {{resource}} thành công",
+  "UPDATE_SUCCESS": "Cập nhật {{resource}} thành công",
+  "DELETE_SUCCESS": "Xóa {{resource}} thành công",
+  "STATUS_UPDATED": "Cập nhật trạng thái {{resource}} thành công",
+  "NOT_FOUND": "Không tìm thấy {{resource}}",
+  "FORBIDDEN": "Bạn không có quyền thực hiện hành động này",
+  "UNAUTHORIZED": "Vui lòng đăng nhập để tiếp tục",
+  "INVALIDLOGIN": "Sai gmail hoặc mật khẩu",
+  "REFRESH_TOKEN_INVALID": "Token làm mới không hợp lệ hoặc đã hết hạn. Vui lòng đăng nhập lại.",
+  "VALIDATION_ERROR": "Dữ liệu không hợp lệ",
+  "SERVER_ERROR": "Có lỗi xảy ra, vui lòng thử lại sau",
+  "DUPLICATE": "{{resource}} đã tồn tại",
+  "BAD_REQUEST": "Yêu cầu không hợp lệ",
+  "NO_CONTENT": "Không có {{resource}} nào",
+  "FETCH_ERROR": "Lấy {{resource}} thất bại",
+  "CREATE_ERROR": "Tạo {{resource}} thất bại",
+  "UPDATE_ERROR": "Cập nhật {{resource}} thất bại",
+  "DELETE_ERROR": "Xóa {{resource}} thất bại"
+}

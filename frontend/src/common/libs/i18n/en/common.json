@@ -1,0 +1,30 @@
+{
+  "notFound": {
+    "title": "Page not found",
+    "message": "It seems the page you are looking for doesn’t exist or has been moved.",
+    "path": "Path: {{path}}",
+    "back": "Go back",
+    "home": "Back to Home",
+    "auto": "Automatically redirecting to home in {{seconds}}s…"
+  },
+  "forbidden": {
+    "title": "Access Denied",
+    "message": "You do not have permission to access this page. Please contact the administrator if you believe this is an error.",
+    "path": "Path: {{path}}",
+    "back": "Go back",
+    "home": "Back to Home"
+  },
+  "auth": {
+    "requiredTitle": "Login Required",
+    "requiredMessage": "Please sign in to continue your booking."
+  },
+  "booking": {
+    "checkoutBlockedTitle": "Incomplete Booking",
+    "checkoutBlockedMessage": "Please select a showtime and seats before proceeding to checkout."
+  },
+  "toast": {
+    "updateError": "An error occurred while updating.",
+    "success": "Success",
+    "error": "Something went wrong"
+  }
+}

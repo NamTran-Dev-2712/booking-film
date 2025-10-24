@@ -1,0 +1,63 @@
+{
+  "history": {
+    "title": "Lịch sử giao dịch",
+    "subtitle": "Theo dõi đơn đặt vé và thanh toán",
+    "transaction_count": "Tổng đơn:",
+    "empty_title": "Chưa có giao dịch",
+    "empty_message": "Đơn của bạn sẽ hiển thị tại đây.",
+    "status_success": "SUCCESS",
+    "movie_info": {
+      "order_code_label": "MÃ ĐƠN",
+      "movie_label": "Phim:",
+      "screening_date_label": "Ngày chiếu:",
+      "screening_time_label": "Suất chiếu:",
+      "cinema_label": "Rạp:",
+      "ticket_count_label": "Số vé",
+      "total_amount_label": "Tổng tiền",
+      "go_to_details_button": "CHI TIẾT →"
+    },
+    "common_notes": {
+      "qr_instruction_1": "• Vui lòng giữ nguyên QR, không gấp/che mờ.",
+      "qr_instruction_2": "• Đến sớm 10 phút để soát vé thuận tiện."
+    }
+  },
+  "order_details": {
+    "order_code_label": "Mã đơn hàng",
+    "copy_button": "Copy",
+    "copied": "Đã copy",
+    "show_qr_button": "Tải ảnh QR",
+    "open_in_new_tab_button": "Mở ảnh trong tab mới",
+
+    "showtime_label": "Thời gian",
+    "theater_room_label": "Phòng chiếu",
+    "seat_count_label": "Số vé",
+    "ticket_type_label": "Loại vé",
+    "seat_type_label": "Loại ghế",
+    "seat_number_label": "Số ghế",
+    "no_tickets": "— Không có vé —",
+
+    "ticket_details_title": "Chi tiết vé",
+    "total_tickets_label": "Tổng vé",
+
+    "food_beverage_details_title": "Chi tiết bắp/nước",
+    "no_food_beverage": "— Không có bắp/nước —",
+    "total_food_beverage_label": "Tổng bắp/nước",
+    "snack_unit_price_prefix": "(đơn giá {{unitPrice}})",
+
+    "total_price_label": "TỔNG TIỀN",
+    "seat_type_single": "SINGLE",
+    "ticket_type_2d": "TWO_D_MOVIE"
+  },
+  "qr_page": {
+    "title": "QR vé phim",
+    "instruction": "Được mở mã này ở quầy soát vé",
+    "reload_qr": "• Bỏ tạo dịch",
+    "movie_title_suffix": "(T16)",
+
+    "qr_status_created": "Đã tạo đơn",
+    "no_order_code": "Chưa có mã đơn hàng",
+    "qr_alt_text": "QR vé phim",
+    "error_title": "Không tải được QR",
+    "error_message": "Vui lòng thử tải lại trang hoặc kiểm tra kết nối."
+  }
+}

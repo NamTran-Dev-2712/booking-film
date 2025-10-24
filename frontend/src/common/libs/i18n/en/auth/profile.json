@@ -1,0 +1,75 @@
+{
+  "pageTitle": "User Profile",
+  "pageSubtitle": "Manage your personal information and account settings",
+
+  "avatar": {
+    "title": "Profile Picture",
+    "uploadBtn": "Upload New Photo",
+    "uploading": "Uploading...",
+    "hint": "JPG, PNG or GIF. Max size 2MB.",
+    "success": "Profile picture updated successfully",
+    "error": "Failed to upload image. Please try again."
+  },
+
+  "info": {
+    "title": "Personal Information",
+    "subtitle": "Update your personal details and contact information",
+    "edit": "Edit",
+    "save": "Save changes",
+    "cancel": "Cancel",
+
+    "fullName": "Full Name",
+    "phone": "Phone Number",
+    "email": "Email",
+    "dob": "Date of Birth",
+
+    "gender": {
+      "label": "Gender",
+      "placeholder": "Select gender",
+      "male": "Male",
+      "female": "Female",
+      "other": "Other"
+    }
+  },
+
+  "security": {
+    "title": "Security",
+    "subtitle": "Manage your password and security settings",
+    "password": {
+      "title": "Password",
+      "desc": "Update your password and security settings",
+      "changeBtn": "Change Password",
+      "updated": "Password updated successfully"
+    },
+    "changeDialog": {
+      "title": "Change Password",
+      "currentLabel": "Current Password",
+      "newLabel": "New Password",
+      "confirmLabel": "Confirm New Password",
+      "currentPlaceholder": "Enter your current password",
+      "newPlaceholder": "Enter your new password",
+      "confirmPlaceholder": "Re-enter your new password",
+      "cancelBtn": "Cancel",
+      "updateBtn": "Update Password",
+      "errors": {
+        "requiredCurrent": "Current password is required.",
+        "requiredNew": "New password is required.",
+        "requiredConfirm": "Please confirm your new password.",
+        "notMatch": "Confirmation password does not match.",
+        "generic": "Could not update the password. Please try again."
+      }
+    },
+    "hints": [
+      "Use a strong password (at least 8 characters, with uppercase, lowercase, numbers, and special characters).",
+      "Do not reuse your password across different websites."
+    ]
+  },
+
+  "toast": {
+    "success": "Success",
+    "error": "Error",
+    "saved": "Updated successfully",
+    "updateSuccess": "Updated successfully",
+    "updateError": "Something went wrong, please try again"
+  }
+}

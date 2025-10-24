@@ -1,0 +1,45 @@
+{
+  "story": {
+    "title": "Our Story",
+    "intro": "For over two decades, Eagle Cinema has been redefining the movie experience across the nation."
+  },
+  "vision": {
+    "title": "Vision & Mission",
+    "body": "We believe cinema is more than entertainment — it's a shared experience that brings people together. Our mission is to deliver premium movie experiences with state-of-the-art technology, comfortable seating, and exceptional service.",
+    "bullets": {
+      "premium": "Premium movie experiences since 2003",
+      "customers": "Over 50 million satisfied customers",
+      "latest": "Latest blockbusters and indie films"
+    }
+  },
+  "locations": {
+    "title": "Our Locations",
+    "openNow": "Open now",
+    "viewShowtimes": "View showtimes"
+  },
+  "why": {
+    "title": "Why Choose Us",
+    "subtitle": "We go beyond just movies — we deliver unforgettable experiences.",
+    "cards": {
+      "premium": {
+        "title": "Premium Experience",
+        "desc": "Luxurious seating, crystal-clear screens, and immersive surround sound for the ultimate movie experience."
+      },
+      "selection": {
+        "title": "Wide Selection",
+        "desc": "From the latest blockbusters to indie films, we bring a diverse collection for all tastes."
+      },
+      "booking": {
+        "title": "Easy Booking",
+        "desc": "Book tickets quickly with our seamless online system and skip the hassle of long queues."
+      },
+      "offers": {
+        "title": "Exclusive Offers",
+        "desc": "Members-only discounts, promotions, and exciting loyalty programs."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "What Our Customers Say"
+  }
+}

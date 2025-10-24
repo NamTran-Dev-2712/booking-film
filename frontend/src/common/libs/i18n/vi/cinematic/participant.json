@@ -1,0 +1,50 @@
+{
+  "page": {
+    "titleActor": "Diễn viên",
+    "titleDirector": "Đạo diễn",
+    "empty": "Không tìm thấy kết quả phù hợp",
+    "loading": "Đang tải..."
+  },
+  "filters": {
+    "country": "Quốc gia",
+    "countryPlaceholder": "Chọn quốc gia",
+    "clear": "Xóa"
+  },
+  "card": {
+    "nationality": "Quốc tịch: {{country}}",
+    "nationalityUpdating": "Quốc tịch: Đang cập nhật",
+    "height": "Chiều cao: {{height}} cm",
+    "heightUpdating": "Chiều cao: Đang cập nhật",
+    "more": "Xem chi tiết"
+  },
+  "detail": {
+    "breadcrumbHome": "Trang chủ",
+    "breadcrumbActor": "Diễn viên",
+    "breadcrumbDirector": "Đạo diễn",
+    "updating": "Thông tin đang được cập nhật",
+    "birthday": "Ngày sinh",
+    "birthdayUpdating": "Đang cập nhật",
+    "height": "Chiều cao",
+    "heightUpdating": "Đang cập nhật",
+    "country": "Quốc tịch",
+    "countryUpdating": "Đang cập nhật",
+    "joinedMovies": "Phim tham gia",
+    "joinedMoviesCount": "{{count}}+",
+    "bookNow": "Đặt vé ngay",
+    "filmListTitle": "Phim đã tham gia",
+    "hotShowing": "Phim nổi bật đang chiếu",
+    "status": {
+      "active": "ĐANG CHIẾU",
+      "inactive": "ĐÃ NGỪNG CHIẾU",
+      "updating": "Đang cập nhật"
+    }
+  },
+  "actions": {
+    "clear": "Xóa",
+    "clearFilters": "Xóa bộ lọc"
+  },
+  "empty": {
+    "noActors": "Không có diễn viên phù hợp",
+    "hint": "Thử đổi bộ lọc hoặc chọn quốc gia khác."
+  }
+}

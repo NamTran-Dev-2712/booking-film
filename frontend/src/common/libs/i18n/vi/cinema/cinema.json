@@ -1,0 +1,78 @@
+{
+  "tabs": {
+    "nowShowing": "Phim Đang Chiếu",
+    "comingSoon": "Phim Sắp Chiếu",
+    "pricing": "Bảng Giá Vé"
+  },
+
+  "sections": {
+    "nowShowingTitle": "PHIM ĐANG CHIẾU",
+    "comingSoonTitle": "PHIM SẮP CHIẾU"
+  },
+
+  "movieCard": {
+    "ageNote": "Phim dành cho khán giả từ {{age}} tuổi trở lên",
+    "genre": "Thể loại",
+    "duration": "{{minutes}} phút",
+    "country": "{{country}}",
+    "subtype": {
+      "dubbing": "LỒNG TIẾNG",
+      "vietsub": "PHỤ ĐỀ"
+    },
+    "rating": "{{rating}}",
+    "showtime": "Lịch chiếu",
+    "noSchedule": "Chưa có lịch chiếu"
+  },
+
+  "showtime": {
+    "today": "Hôm nay",
+    "seeAll": "Xem tất cả lịch chiếu",
+    "collapse": "Thu gọn"
+  },
+
+  "pricing": {
+    "title": "BẢNG GIÁ VÉ",
+    "applyAt": "Áp dụng tại {{cinema}}. Giá hiển thị theo từng ngày.",
+    "formatTabs": {
+      "twoD": "2D",
+      "threeD": "3D"
+    },
+    "table": {
+      "day": "Ngày",
+      "groups": {
+        "adult": "Người lớn",
+        "student": "HSSV-U22-GV",
+        "test": "Test Payment",
+        "adultCouple": "Người lớn (Ghế đôi)"
+      },
+      "weekdays": {
+        "mon": "Thứ 2",
+        "tue": "Thứ 3",
+        "wed": "Thứ 4",
+        "thu": "Thứ 5",
+        "fri": "Thứ 6",
+        "sat": "Thứ 7",
+        "sun": "Chủ nhật"
+      },
+      "priceChip": "{{price}}"
+    },
+    "notes": {
+      "title": "Ghi chú",
+      "items": [
+        "Giá có thể thay đổi theo chính sách của rạp.",
+        "Chưa bao gồm phụ thu ghế đôi / phim bom tấn (nếu có).",
+        "Vé HSSV/U22/GV cần xuất trình giấy tờ hợp lệ khi mua/soát vé."
+      ]
+    }
+  },
+
+  "common": {
+    "units": {
+      "minute": "phút",
+      "currency": "₫"
+    },
+    "buttons": {
+      "showtime": "Lịch chiếu"
+    }
+  }
+}

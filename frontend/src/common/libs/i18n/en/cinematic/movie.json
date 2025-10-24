@@ -1,0 +1,70 @@
+{
+  "title": "Movies",
+  "filters": {
+    "labels": {
+      "category": "Genre",
+      "country": "Country",
+      "year": "Year",
+      "status": "Status",
+      "sort": "Sort",
+      "newest": "Newest"
+    },
+    "placeholders": {
+      "category": "Select genre",
+      "country": "Select country",
+      "year": "Select year",
+      "status": "Select status",
+      "sort": "Select sorting"
+    },
+    "statusOptions": {
+      "all": "All",
+      "showing": "Now Showing",
+      "coming": "Coming Soon",
+      "inactive": "Inactive"
+    },
+    "sortOptions": {
+      "newest": "Newest",
+      "oldest": "Oldest",
+      "nameAsc": "Title (A → Z)",
+      "nameDesc": "Title (Z → A)",
+      "popular": "Popular"
+    },
+    "actions": {
+      "apply": "Apply",
+      "clear": "Clear"
+    },
+    "mobileOpen": "Filter / Sort",
+    "drawerTitle": "Filters"
+  },
+  "results": {
+    "found": "{{count}} movies found",
+    "empty": "No matching movies."
+  },
+  "pagination": {
+    "seeMore": "See more",
+    "previous": "Previous",
+    "next": "Next"
+  },
+  "units": {
+    "minute": "min"
+  },
+  "detail": {
+    "descriptionTitle": "DESCRIPTION",
+    "contentTitle": "Synopsis",
+    "director": "Director",
+    "directors": "Directors",
+    "actor": "Cast",
+    "actors": "Cast",
+    "release": "Release",
+    "updating": "Updating",
+    "watchTrailer": "Watch trailer",
+    "closeTrailer": "Close trailer",
+    "noTrailer": "No trailer yet",
+    "ageRestricted": "T{{age}}: Suitable for audiences aged {{age}} and above ({{age}}+)",
+    "ageAll": "P: Suitable for all ages (P)",
+    "role": {
+      "director": "Director",
+      "actor": "Actor"
+    }
+  }
+}

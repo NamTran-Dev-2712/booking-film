@@ -1,0 +1,67 @@
+{
+  "user": { "singular": "user", "plural": "users" },
+  "auth": { "singular": "authentication", "plural": "authentications" },
+  "manufacturer": { "singular": "manufacturer", "plural": "manufacturers" },
+  "category": { "singular": "category", "plural": "categories" },
+  "participant": { "singular": "participant", "plural": "participants" },
+  "movie": { "singular": "movie", "plural": "movies" },
+  "movieSnapshot": {
+    "singular": "movie snapshot",
+    "plural": "movie snapshots"
+  },
+  "movieCategory": {
+    "singular": "movie category",
+    "plural": "movie categories"
+  },
+  "movieParticipant": {
+    "singular": "movie participant",
+    "plural": "movie participants"
+  },
+  "cinema": { "singular": "cinema", "plural": "cinemas" },
+  "theater": { "singular": "theater", "plural": "theaters" },
+  "seat": { "singular": "seat", "plural": "seats" },
+  "ticket": { "singular": "ticket", "plural": "tickets" },
+  "ticketSchedule": {
+    "singular": "ticket schedule",
+    "plural": "ticket schedules"
+  },
+  "snack": { "singular": "snack", "plural": "snacks" },
+  "snackCinema": { "singular": "cinema snack", "plural": "cinema snacks" },
+  "schedule": { "singular": "schedule", "plural": "schedules" },
+  "seatBookedSchedule": {
+    "singular": "seat booked schedule",
+    "plural": "seat booked schedules"
+  },
+  "seatHold": { "singular": "seat hold", "plural": "seat holds" },
+  "transaction": { "singular": "transaction", "plural": "transactions" },
+  "transactionTicket": {
+    "singular": "transaction ticket",
+    "plural": "transaction tickets"
+  },
+  "transactionSnack": {
+    "singular": "transaction snack",
+    "plural": "transaction snacks"
+  },
+  "payment": { "singular": "payment", "plural": "payments" },
+  "upload": { "singular": "upload", "plural": "uploads" },
+  "file": { "singular": "file", "plural": "files" },
+  "notification": { "singular": "notification", "plural": "notifications" },
+  "banner": { "singular": "banner", "plural": "banners" },
+  "promotion": { "singular": "promotion", "plural": "promotions" },
+  "review": { "singular": "review", "plural": "reviews" },
+  "comment": { "singular": "comment", "plural": "comments" },
+  "favorite": { "singular": "favorite", "plural": "favorites" },
+  "system": { "singular": "system", "plural": "systems" },
+  "config": { "singular": "configuration", "plural": "configurations" },
+  "dashboard": { "singular": "dashboard", "plural": "dashboards" },
+  "report": { "singular": "report", "plural": "reports" },
+  "log": { "singular": "log", "plural": "logs" },
+  "setting": { "singular": "setting", "plural": "settings" },
+  "email": { "singular": "email", "plural": "emails" },
+  "phone": { "singular": "phone", "plural": "phones" },
+  "role": { "singular": "role", "plural": "roles" },
+  "permission": { "singular": "permission", "plural": "permissions" },
+  "session": { "singular": "session", "plural": "sessions" },
+  "token": { "singular": "token", "plural": "tokens" },
+  "refreshToken": { "singular": "refresh token", "plural": "refresh tokens" }
+}

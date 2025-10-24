@@ -1,0 +1,136 @@
+@layer theme, base, primereact, utilities;
+@import 'tailwindcss';
+
+@import 'primereact/resources/themes/lara-light-blue/theme.css';
+@import 'primereact/resources/primereact.min.css';
+@import 'primeicons/primeicons.css';
+
+@import 'tailwindcss/theme' layer(theme);
+@import 'tailwindcss/preflight' layer(base);
+@import 'tailwindcss/utilities' layer(utilities);
+
+/* slick */
+@import 'slick-carousel/slick/slick.css';
+@import 'slick-carousel/slick/slick-theme.css';
+/* font title */
+@import '@fontsource/anton';
+@layer utilities {
+  .font-title {
+    font-family: 'Anton', sans-serif;
+    letter-spacing: 0.5px;
+  }
+}
+/* custom responsive header */
+@media (min-width: 1200px) {
+  .custom-search\:block {
+    display: block;
+  }
+  .custom-search\:hidden {
+    display: none;
+  }
+}
+@media (min-width: 600px) {
+  .custom-login\:block {
+    display: block;
+  }
+}
+.custom-autofill:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0px 1000px #14335e inset !important; /* bg-slate-800 */
+  -webkit-text-fill-color: white !important; /* text-white */
+}
+
+html,
+body {
+  overflow-x: hidden;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* Track nền */
+::-webkit-scrollbar-track {
+  background: #1a1a2e;
+}
+
+/* Thumb kéo */
+::-webkit-scrollbar-thumb {
+  background: #8b5cf6;
+  border-radius: 8px;
+  border: 2px solid #1a1a2e;
+}
+
+/* Hover */
+::-webkit-scrollbar-thumb:hover {
+  background: #a78bfa;
+}
+
+/* Loại bỏ 2 nút mũi tên trên thanh scroll (start & end buttons) */
+::-webkit-scrollbar-button {
+  display: none;
+  height: 0;
+  width: 0;
+}
+
+/* Firefox */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #8b5cf6 #1a1a2e;
+}
+
+/* Ẩn scrollbar trên mobile */
+@media (max-width: 768px) {
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* Firefox mobile */
+  * {
+    scrollbar-width: none;
+  }
+}
+
+.custom-birthday-calendar .p-inputtext {
+  background-color: transparent !important; /* slate-700 */
+  color: white !important;
+  border: none !important;
+}
+
+.custom-input .p-inputtext {
+  padding: 0.5rem 0.75rem !important; /* nhỏ hơn mặc định */
+  font-size: 1rem !important; /* ~ text-xs */
+  color: black !important; /* chữ đen */
+}
+
+.custom-input .p-dropdown-panel {
+  z-index: 10 !important;
+}
+
+/* Menu item bên trong dropdown */
+.custom-input .p-dropdown-items .p-dropdown-item {
+  font-size: 0.75rem !important; /* text nhỏ */
+  color: black !important;
+}
+
+/* Up size image hcn*/
+.custom-fileupload .p-fileupload-file-thumbnail {
+  width: 320px;
+  height: 180px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+/* Up size image square*/
+.custom-fileupload-square .p-fileupload-file-thumbnail {
+  width: 180px;
+  height: 180px;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}

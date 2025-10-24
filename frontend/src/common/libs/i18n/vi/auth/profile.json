@@ -1,0 +1,75 @@
+{
+  "pageTitle": "Hồ sơ người dùng",
+  "pageSubtitle": "Quản lý thông tin cá nhân và cài đặt tài khoản",
+
+  "avatar": {
+    "title": "Ảnh đại diện",
+    "uploadBtn": "Tải ảnh mới",
+    "uploading": "Đang tải lên...",
+    "hint": "Chấp nhận định dạng JPG, PNG hoặc GIF. Dung lượng tối đa 2MB.",
+    "success": "Cập nhật ảnh đại diện thành công",
+    "error": "Không thể tải ảnh lên. Vui lòng thử lại."
+  },
+
+  "info": {
+    "title": "Thông tin cá nhân",
+    "subtitle": "Cập nhật thông tin cá nhân và liên hệ",
+    "edit": "Chỉnh sửa",
+    "save": "Lưu thay đổi",
+    "cancel": "Hủy",
+
+    "fullName": "Họ và tên",
+    "phone": "Số điện thoại",
+    "email": "Email",
+    "dob": "Ngày sinh",
+
+    "gender": {
+      "label": "Giới tính",
+      "placeholder": "Chọn giới tính",
+      "male": "Nam",
+      "female": "Nữ",
+      "other": "Khác"
+    }
+  },
+
+  "security": {
+    "title": "Bảo mật",
+    "subtitle": "Quản lý mật khẩu và các cài đặt bảo mật",
+    "password": {
+      "title": "Mật khẩu",
+      "desc": "Cập nhật mật khẩu và thiết lập bảo mật",
+      "changeBtn": "Đổi mật khẩu",
+      "updated": "Đã cập nhật mật khẩu thành công"
+    },
+    "changeDialog": {
+      "title": "Đổi mật khẩu",
+      "currentLabel": "Mật khẩu hiện tại",
+      "newLabel": "Mật khẩu mới",
+      "confirmLabel": "Xác nhận mật khẩu mới",
+      "currentPlaceholder": "Nhập mật khẩu hiện tại",
+      "newPlaceholder": "Nhập mật khẩu mới",
+      "confirmPlaceholder": "Nhập lại mật khẩu mới",
+      "cancelBtn": "Hủy",
+      "updateBtn": "Cập nhật mật khẩu",
+      "errors": {
+        "requiredCurrent": "Vui lòng nhập mật khẩu hiện tại.",
+        "requiredNew": "Vui lòng nhập mật khẩu mới.",
+        "requiredConfirm": "Vui lòng xác nhận mật khẩu mới.",
+        "notMatch": "Mật khẩu xác nhận không khớp.",
+        "generic": "Không thể cập nhật mật khẩu. Vui lòng thử lại."
+      }
+    },
+    "hints": [
+      "Sử dụng mật khẩu mạnh (tối thiểu 8 ký tự, có chữ hoa, chữ thường, số và ký tự đặc biệt).",
+      "Không dùng lại mật khẩu ở nhiều trang web khác nhau."
+    ]
+  },
+
+  "toast": {
+    "success": "Thành công",
+    "error": "Lỗi",
+    "saved": "Đã cập nhật thành công",
+    "updateSuccess": "Cập nhật thành công",
+    "updateError": "Có lỗi xảy ra, vui lòng thử lại"
+  }
+}

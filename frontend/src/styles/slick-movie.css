@@ -1,0 +1,23 @@
+/* custom responsive button slick */
+@media (max-width: 1400px) {
+  .custom-next-arrow {
+    right: 20px;
+  }
+  .custom-prev-arrow {
+    left: 20px;
+  }
+}
+.slick-prev::before,
+.slick-next::before {
+  display: none;
+}
+
+.slick-slide > div {
+  margin: 0 8px; /* tạo khoảng cách giữa các slide */
+}
+
+.slick-dots li.slick-active div {
+  background-color: white; /* ví dụ bg-slate-900 */
+  width: 12px;
+  height: 12px;
+}

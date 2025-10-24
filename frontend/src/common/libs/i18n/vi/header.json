@@ -1,0 +1,45 @@
+{
+  "brand": "Eagle Cinema",
+  "subtitle": "Booking Web",
+  "searchPlaceholder": "Tìm kiếm phim, rạp...",
+  "nav": {
+    "movies": "Phim điện ảnh",
+    "actors": "Diễn viên",
+    "directors": "Đạo diễn",
+    "about": "Giới thiệu",
+    "showtimes": "Lịch chiếu"
+  },
+  "quick": {
+    "pickCinema": "Chọn rạp",
+    "showtimes": "Lịch chiếu",
+    "bookNow": "ĐẶT VÉ NGAY"
+  },
+  "user": {
+    "login": "Đăng nhập",
+    "register": "Đăng ký"
+  },
+  "userMenu": {
+    "open": "Mở menu tài khoản",
+    "profile": "Trang cá nhân",
+    "history": "Lịch sử",
+    "logout": "Đăng xuất"
+  },
+  "language": {
+    "label": "Tiếng Việt",
+    "switch": "Đổi ngôn ngữ"
+  },
+  "bottomBar": {
+    "showtimes": "Lịch chiếu",
+    "movies": "Phim điện ảnh",
+    "account": "Tài khoản",
+    "login": "Đăng nhập"
+  },
+  "mobile": {
+    "pickCinema": "Chọn Rạp",
+    "noCinema": "Chưa có rạp",
+    "menuTitle": "🎬 Menu",
+    "functions": "Chức năng",
+    "logout": "Đăng xuất",
+    "openMenuAria": "Mở menu"
+  }
+}

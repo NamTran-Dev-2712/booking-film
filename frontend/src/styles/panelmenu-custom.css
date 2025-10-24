@@ -1,0 +1,120 @@
+.custom-sidebar-panelmenu .p-panelmenu {
+  background: transparent;
+  border: none;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-panel {
+  margin-bottom: 0.5rem;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-header-content {
+  background-color: transparent;
+  border: none;
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-header-link {
+  padding: 0.875rem 1.25rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #cbd5e1;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+  white-space: nowrap;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-header-link:hover {
+  background-color: #1e293b;
+  color: #ffffff;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-header-link .p-menuitem-icon {
+  font-size: 1.1rem;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-header-link .p-panelmenu-icon {
+  font-size: 0.8rem;
+  margin-left: auto;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-content {
+  background-color: rgba(30, 41, 59, 0.5);
+  border-radius: 0 0 8px 8px;
+  padding: 0.5rem 0;
+  overflow: hidden;
+}
+
+.custom-sidebar-panelmenu .p-menuitem-link {
+  padding: 0.75rem 1.25rem 0.75rem 2.5rem;
+  font-size: 0.85rem;
+  color: #94a3b8;
+  border-radius: 6px;
+  margin: 0 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+  white-space: nowrap;
+}
+
+.custom-sidebar-panelmenu .p-menuitem-link .p-menuitem-icon {
+  font-size: 0.9rem;
+}
+
+.custom-sidebar-panelmenu .p-panelmenu-header.p-highlight > .p-panelmenu-header-content {
+  background-color: #1e293b;
+}
+
+.custom-sidebar-panelmenu
+  .p-panelmenu-header.p-highlight
+  > .p-panelmenu-header-content
+  > .p-panelmenu-header-link {
+  color: #ffffff;
+}
+
+/* Collapsed Styles */
+.custom-sidebar-panelmenu.collapsed .p-panelmenu-header-link {
+  justify-content: center;
+  padding: 0.875rem;
+}
+
+.custom-sidebar-panelmenu.collapsed .p-menuitem-text,
+.custom-sidebar-panelmenu.collapsed .p-panelmenu-icon {
+  display: none;
+}
+
+.custom-sidebar-panelmenu.collapsed .p-panelmenu-content {
+  display: none;
+}
+
+/* Popup menu for collapsed sidebar */
+.sidebar-popup-menu {
+  background-color: #1e293b;
+  border: 1px solid #334155;
+}
+
+.sidebar-popup-menu .p-menuitem-link {
+  color: #cbd5e1;
+  gap: 0.75rem;
+}
+
+.sidebar-popup-menu .p-menuitem-link:hover {
+  background-color: #334155;
+  color: #ffffff;
+}
+
+.sidebar-popup-menu .p-menuitem-icon {
+  color: #94a3b8;
+}
+
+.sidebar-popup-menu .p-menuitem-link:hover .p-menuitem-icon {
+  color: #ffffff;
+}

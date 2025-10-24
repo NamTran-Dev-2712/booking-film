@@ -1,0 +1,137 @@
+{
+  "schedule": {
+    "title": "Lịch chiếu",
+    "todayChip": {
+      "date": "{{day}}/{{month}}",
+      "label": "Hôm nay"
+    },
+    "province": {
+      "label": "Tỉnh / Thành phố",
+      "placeholder": "Chọn tỉnh / thành"
+    },
+    "theaterListTitle": "Danh sách rạp",
+    "theaterCard": {
+      "address": "{{address}}",
+      "showtimeLabel": "Suất chiếu",
+      "noShowtime": "Hiện chưa có suất chiếu phù hợp."
+    },
+    "emptyDay": "Không có lịch chiếu cho ngày này."
+  },
+
+  "ticket": {
+    "title": "Chọn loại vé",
+    "type": {
+      "single": "SINGLE",
+      "couple": "COUPLE"
+    },
+    "price": "{{price}} đ",
+    "counter": {
+      "decrease": "Giảm",
+      "increase": "Tăng",
+      "value": "{{value}}"
+    },
+    "loading": "Đang tải vé…",
+    "loadError": "Không tải được danh sách vé",
+    "empty": "Không có vé nào hoạt động"
+  },
+
+  "seat": {
+    "title": "Chọn ghế - {{room}}",
+    "screen": "Màn hình",
+    "legend": {
+      "normal": "Ghế thường",
+      "couple": "Ghế đôi",
+      "selected": "Đã chọn",
+      "booked": "Đã đặt"
+    },
+    "status": {
+      "available": "Còn trống",
+      "unavailable": "Không khả dụng"
+    },
+    "aria": {
+      "removeSeat": "Xoá ghế"
+    }
+  },
+
+  "combo": {
+    "title": "Bắp nước & đồ uống",
+    "quantityShort": "SL: {{qty}}",
+    "add": "Thêm",
+    "remove": "Bớt",
+    "priceUnit": "{{price}} đ",
+    "note": "",
+    "loading": "Đang tải bắp nước…",
+    "loadError": "Không tải được danh sách đồ ăn",
+    "empty": "Không có bắp nước nào hoạt động",
+    "groups": {
+      "combo": "Combo 2 ngăn",
+      "popcorn": "Bắp rang",
+      "drink": "Đồ uống"
+    }
+  },
+
+  "checkout": {
+    "title": "Thanh toán",
+    "overviewTitle": "Tổng quan đơn hàng",
+    "emptyHint": "Chưa có mục nào. Hãy chọn vé, ghế và bắp nước để xem tóm tắt tại đây.",
+    "movieHeader": {
+      "agePrefix": "T",
+      "ageAll": "P"
+    },
+    "summary": {
+      "cinema": "{{cinema}}",
+      "address": "{{address}}",
+      "timeline": "{{time}} • {{weekday}} • {{date}} • Phòng {{room}}",
+      "room": "Phòng {{room}}",
+      "ticket": "Vé",
+      "seat": "Ghế",
+      "food": "Bắp nước",
+      "noneSelected": "Chưa chọn {{what}}.",
+      "totalTickets": "Tổng vé: {{count}}",
+      "linePrice": "{{price}} đ / phần",
+      "perTicket": "/ vé",
+      "perItem": "/ phần",
+      "grandTotal": "{{total}} đ"
+    },
+    "actions": {
+      "pay": "Thanh toán",
+      "back": "Quay lại",
+      "continue": "Tiếp tục",
+      "processing": "Đang xử lý…"
+    },
+    "mismatch": {
+      "title": "Chưa khớp số ghế và số vé:",
+      "item": "{{type}}: đã chọn ghế {{selected}} / cần {{need}}",
+      "help": "Vui lòng chọn đủ ghế tương ứng với số vé từng loại trước khi thanh toán."
+    }
+  },
+
+  "common": {
+    "today": "Hôm nay",
+    "weekday": {
+      "mon": "Thứ Hai",
+      "tue": "Thứ Ba",
+      "wed": "Thứ Tư",
+      "thu": "Thứ Năm",
+      "fri": "Thứ Sáu",
+      "sat": "Thứ Bảy",
+      "sun": "Chủ Nhật"
+    },
+    "units": {
+      "currency": "đ"
+    }
+  },
+
+  "errors": {
+    "selectTicket": "Vui lòng chọn ít nhất một vé.",
+    "selectSeat": "Vui lòng chọn ghế.",
+    "soldOut": "Suất chiếu này đã hết.",
+    "seat": {
+      "summary": "Lỗi",
+      "duplicate": "Ghế này đã được chọn.",
+      "noTicketType": "Bạn chưa chọn vé cho loại ghế {{type}}.",
+      "limit": "Bạn đã chọn đủ số ghế cho loại vé này.",
+      "cannotSelect": "Không thể chọn ghế."
+    }
+  }
+}

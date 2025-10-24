@@ -1,0 +1,70 @@
+{
+  "title": "Phim điện ảnh",
+  "filters": {
+    "labels": {
+      "category": "Thể loại",
+      "country": "Quốc gia",
+      "year": "Năm",
+      "status": "Trạng thái",
+      "sort": "Sắp xếp",
+      "newest": "Mới nhất"
+    },
+    "placeholders": {
+      "category": "Chọn thể loại",
+      "country": "Chọn quốc gia",
+      "year": "Chọn năm",
+      "status": "Chọn trạng thái",
+      "sort": "Chọn sắp xếp"
+    },
+    "statusOptions": {
+      "all": "Tất cả",
+      "showing": "Đang chiếu",
+      "coming": "Sắp chiếu",
+      "inactive": "Ngừng chiếu"
+    },
+    "sortOptions": {
+      "newest": "Mới nhất",
+      "oldest": "Cũ nhất",
+      "nameAsc": "Tên (A → Z)",
+      "nameDesc": "Tên (Z → A)",
+      "popular": "Phổ biến"
+    },
+    "actions": {
+      "apply": "Áp dụng",
+      "clear": "Xóa lọc"
+    },
+    "mobileOpen": "Phân loại / Bộ lọc",
+    "drawerTitle": "Bộ lọc"
+  },
+  "results": {
+    "found": "Tìm thấy {{count}} phim",
+    "empty": "Không có phim phù hợp."
+  },
+  "pagination": {
+    "seeMore": "Xem thêm",
+    "previous": "Trước",
+    "next": "Sau"
+  },
+  "units": {
+    "minute": "phút"
+  },
+  "detail": {
+    "descriptionTitle": "MÔ TẢ",
+    "contentTitle": "Nội dung phim",
+    "director": "Đạo diễn",
+    "directors": "Đạo diễn",
+    "actor": "Diễn viên",
+    "actors": "Diễn viên",
+    "release": "Khởi chiếu",
+    "updating": "Đang cập nhật",
+    "watchTrailer": "Xem trailer",
+    "closeTrailer": "Đóng trailer",
+    "noTrailer": "Chưa có trailer",
+    "ageRestricted": "T{{age}}: Phim dành cho khán giả từ đủ {{age}} tuổi trở lên ({{age}}+)",
+    "ageAll": "P: Phù hợp với mọi lứa tuổi (P)",
+    "role": {
+      "director": "Director",
+      "actor": "Actor"
+    }
+  }
+}

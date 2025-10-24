@@ -1,0 +1,31 @@
+/* Tùy chỉnh nút điều hướng trái/phải */
+.custom-galleria .p-galleria-item-prev,
+.custom-galleria .p-galleria-item-next {
+  color: white;
+  border: none;
+  width: 3rem;
+  height: 3rem;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 20;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-size: 1.25rem;
+  transition: all 0.3s;
+}
+
+.custom-galleria .p-galleria-item-prev:hover,
+.custom-galleria .p-galleria-item-next:hover {
+  background-color: white;
+  color: black;
+}
+
+.custom-galleria .p-galleria-item-prev {
+  left: 1rem;
+}
+
+.custom-galleria .p-galleria-item-next {
+  right: 1rem;
+}

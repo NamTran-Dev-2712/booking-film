@@ -1,0 +1,47 @@
+/* Wrapper cho khu Steps */
+.my-steps {
+  position: relative;
+}
+
+/* Ẩn HOÀN TOÀN connector & nửa hình tròn mặc định */
+.my-steps .p-steps .p-steps-item::before,
+.my-steps .p-steps .p-steps-item::after,
+.my-steps .p-steps .p-steps-item .p-menuitem-link::before,
+.my-steps .p-steps .p-steps-item .p-menuitem-link::after {
+  content: none !important;
+  border: 0 !important;
+  background: transparent !important;
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;
+}
+
+/* Ẩn số mặc định (vì bạn render số custom) */
+.my-steps .p-steps-number {
+  display: none !important;
+}
+
+/* Làm trong suốt link + bỏ viền/shadow mặc định */
+.my-steps .p-steps .p-steps-item .p-menuitem-link {
+  background: transparent !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Đặt Steps lên trên line custom (để line không đè chữ) */
+.my-steps .p-steps {
+  position: relative;
+  z-index: 2;
+}
+
+/* Line CUSTOM phía sau, không nhận click */
+.my-steps__line {
+  position: absolute;
+  left: 1rem;
+  right: 1rem;
+  top: 18px; /* canh giữa vòng tròn số */
+  height: 1px;
+  background: rgba(255, 255, 255, 0.35);
+  z-index: 1; /* thấp hơn .p-steps */
+  pointer-events: none; /* không chặn click vào steps */
+}

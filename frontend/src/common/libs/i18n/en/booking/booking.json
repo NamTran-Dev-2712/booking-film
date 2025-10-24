@@ -1,0 +1,137 @@
+{
+  "schedule": {
+    "title": "Showtimes",
+    "todayChip": {
+      "date": "{{day}}/{{month}}",
+      "label": "Today"
+    },
+    "province": {
+      "label": "Province / City",
+      "placeholder": "Select province / city"
+    },
+    "theaterListTitle": "Theater list",
+    "theaterCard": {
+      "address": "{{address}}",
+      "showtimeLabel": "Showtimes",
+      "noShowtime": "No matching showtimes available."
+    },
+    "emptyDay": "No showtimes for this day."
+  },
+
+  "ticket": {
+    "title": "Choose ticket types",
+    "type": {
+      "single": "SINGLE",
+      "couple": "COUPLE"
+    },
+    "price": "{{price}} ₫",
+    "counter": {
+      "decrease": "Decrease",
+      "increase": "Increase",
+      "value": "{{value}}"
+    },
+    "loading": "Loading tickets…",
+    "loadError": "Failed to load tickets",
+    "empty": "No active tickets"
+  },
+
+  "seat": {
+    "title": "Choose seats - {{room}}",
+    "screen": "Screen",
+    "legend": {
+      "normal": "Standard",
+      "couple": "Couple",
+      "selected": "Selected",
+      "booked": "Booked"
+    },
+    "status": {
+      "available": "Available",
+      "unavailable": "Unavailable"
+    },
+    "aria": {
+      "removeSeat": "Remove seat"
+    }
+  },
+
+  "combo": {
+    "title": "Snacks & drinks",
+    "quantityShort": "Qty: {{qty}}",
+    "add": "Add",
+    "remove": "Remove",
+    "priceUnit": "{{price}} ₫",
+    "note": "",
+    "loading": "Loading snacks…",
+    "loadError": "Failed to load snacks",
+    "empty": "No active snacks available",
+    "groups": {
+      "combo": "2-compartment Combo",
+      "popcorn": "Popcorn",
+      "drink": "Drinks"
+    }
+  },
+
+  "checkout": {
+    "title": "Checkout",
+    "overviewTitle": "Order overview",
+    "emptyHint": "Nothing selected yet. Pick tickets, seats and combos to see a summary here.",
+    "movieHeader": {
+      "agePrefix": "T",
+      "ageAll": "P"
+    },
+    "summary": {
+      "cinema": "{{cinema}}",
+      "address": "{{address}}",
+      "timeline": "{{time}} • {{weekday}} • {{date}} • Room {{room}}",
+      "room": "Room {{room}}",
+      "ticket": "Tickets",
+      "seat": "Seats",
+      "food": "Snacks",
+      "noneSelected": "No {{what}} selected.",
+      "totalTickets": "Total tickets: {{count}}",
+      "linePrice": "{{price}} ₫ / item",
+      "perTicket": "/ ticket",
+      "perItem": "/ item",
+      "grandTotal": "{{total}} ₫"
+    },
+    "actions": {
+      "pay": "Pay",
+      "back": "Back",
+      "continue": "Continue",
+      "processing": "Processing…"
+    },
+    "mismatch": {
+      "title": "Seats and tickets do not match:",
+      "item": "{{type}}: selected {{selected}} / needed {{need}}",
+      "help": "Please select enough seats for each ticket type before paying."
+    }
+  },
+
+  "common": {
+    "today": "Today",
+    "weekday": {
+      "mon": "Monday",
+      "tue": "Tuesday",
+      "wed": "Wednesday",
+      "thu": "Thursday",
+      "fri": "Friday",
+      "sat": "Saturday",
+      "sun": "Sunday"
+    },
+    "units": {
+      "currency": "₫"
+    }
+  },
+
+  "errors": {
+    "selectTicket": "Please select at least one ticket.",
+    "selectSeat": "Please choose your seats.",
+    "soldOut": "This showtime is sold out.",
+    "seat": {
+      "summary": "Error",
+      "duplicate": "This seat is already selected.",
+      "noTicketType": "You haven't selected a ticket for {{type}} seats.",
+      "limit": "You've reached the seat limit for this ticket type.",
+      "cannotSelect": "Cannot select this seat."
+    }
+  }
+}

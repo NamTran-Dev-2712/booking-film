@@ -1,0 +1,70 @@
+{
+  "user": { "singular": "người dùng", "plural": "người dùng" },
+  "auth": { "singular": "xác thực", "plural": "xác thực" },
+  "manufacturer": {
+    "singular": "hãng sản xuất",
+    "plural": "các hãng sản xuất"
+  },
+  "category": { "singular": "thể loại", "plural": "các thể loại" },
+  "participant": { "singular": "diễn viên", "plural": "các diễn viên" },
+  "movie": { "singular": "phim", "plural": "các phim" },
+  "movieSnapshot": {
+    "singular": "bản chụp phim",
+    "plural": "các bản chụp phim"
+  },
+  "movieCategory": {
+    "singular": "thể loại phim",
+    "plural": "các thể loại phim"
+  },
+  "movieParticipant": {
+    "singular": "người tham gia phim",
+    "plural": "các người tham gia phim"
+  },
+  "cinema": { "singular": "rạp chiếu", "plural": "các rạp chiếu" },
+  "theater": { "singular": "phòng chiếu", "plural": "các phòng chiếu" },
+  "seat": { "singular": "ghế", "plural": "các ghế" },
+  "ticket": { "singular": "vé", "plural": "các vé" },
+  "ticketSchedule": { "singular": "lịch vé", "plural": "các lịch vé" },
+  "snack": { "singular": "đồ ăn nhẹ", "plural": "các đồ ăn nhẹ" },
+  "snackCinema": { "singular": "đồ ăn tại rạp", "plural": "các đồ ăn tại rạp" },
+  "schedule": { "singular": "lịch chiếu", "plural": "các lịch chiếu" },
+  "seatBookedSchedule": {
+    "singular": "ghế đã đặt",
+    "plural": "các ghế đã đặt"
+  },
+  "seatHold": { "singular": "ghế tạm giữ", "plural": "các ghế tạm giữ" },
+  "transaction": { "singular": "giao dịch", "plural": "các giao dịch" },
+  "transactionTicket": {
+    "singular": "vé giao dịch",
+    "plural": "các vé giao dịch"
+  },
+  "transactionSnack": {
+    "singular": "đồ ăn giao dịch",
+    "plural": "các đồ ăn giao dịch"
+  },
+  "payment": { "singular": "thanh toán", "plural": "các thanh toán" },
+  "upload": { "singular": "tải lên", "plural": "tải lên" },
+  "file": { "singular": "tệp tin", "plural": "các tệp tin" },
+  "notification": { "singular": "thông báo", "plural": "các thông báo" },
+  "banner": { "singular": "biểu ngữ", "plural": "các biểu ngữ" },
+  "promotion": { "singular": "khuyến mãi", "plural": "các khuyến mãi" },
+  "review": { "singular": "đánh giá", "plural": "các đánh giá" },
+  "comment": { "singular": "bình luận", "plural": "các bình luận" },
+  "favorite": { "singular": "yêu thích", "plural": "mục yêu thích" },
+  "system": { "singular": "hệ thống", "plural": "các hệ thống" },
+  "config": { "singular": "cấu hình", "plural": "các cấu hình" },
+  "dashboard": {
+    "singular": "bảng điều khiển",
+    "plural": "các bảng điều khiển"
+  },
+  "report": { "singular": "báo cáo", "plural": "các báo cáo" },
+  "log": { "singular": "nhật ký", "plural": "các nhật ký" },
+  "setting": { "singular": "thiết lập", "plural": "các thiết lập" },
+  "email": { "singular": "email", "plural": "email" },
+  "phone": { "singular": "số điện thoại", "plural": "các số điện thoại" },
+  "role": { "singular": "vai trò", "plural": "các vai trò" },
+  "permission": { "singular": "quyền hạn", "plural": "các quyền hạn" },
+  "session": { "singular": "phiên", "plural": "các phiên" },
+  "token": { "singular": "mã xác thực", "plural": "các mã xác thực" },
+  "refreshToken": { "singular": "mã làm mới", "plural": "các mã làm mới" }
+}

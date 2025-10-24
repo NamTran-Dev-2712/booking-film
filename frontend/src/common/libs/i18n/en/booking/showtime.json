@@ -1,0 +1,57 @@
+{
+  "title": "Showtimes",
+  "steps": {
+    "day": "1. Day",
+    "movie": "2. Movie",
+    "cinema": "3. Cinema"
+  },
+  "select": {
+    "today": "Today",
+    "chooseDay": "Choose day",
+    "chooseMovie": "Choose movie",
+    "chooseCinema": "Choose cinema"
+  },
+  "empty": {
+    "noShowtime": "No showtimes",
+    "noResult": "No matching showtimes."
+  },
+  "movieCard": {
+    "genres": "Genres",
+    "duration": "{{minutes}} min",
+    "country": "{{country}}",
+    "subtitleType": {
+      "dubbing": "Dubbing",
+      "sub": "Subtitled",
+      "raw": "Original"
+    },
+    "age": "Age: {{age}}+"
+  },
+  "list": {
+    "seeAll": "See all showtimes",
+    "collapse": "Collapse"
+  },
+  "theater": {
+    "brandPrefix": "Eagle Cinema",
+    "showtime": "Showtime",
+    "address": "{{address}}"
+  },
+  "chips": {
+    "today": "Today"
+  },
+  "misc": {
+    "time": "{{time}}",
+    "date": "{{date}}",
+    "province": "{{province}}"
+  },
+  "filter": {
+    "step": { "date": "1. Date", "movie": "2. Movie", "cinema": "3. Cinema" },
+    "placeholder": { "date": "Select date", "movie": "Select movie", "cinema": "Select cinema" },
+    "today": "Today"
+  },
+  "card": {
+    "posterAlt": "Poster {{title}}",
+    "minute": "min",
+    "noShowtime": "No showtimes available",
+    "showtimeLabel": "Showtime"
+  }
+}

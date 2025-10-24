@@ -1,0 +1,17 @@
+{
+  "empty_keyword": {
+    "title": "Nhập từ khóa để bắt đầu tìm kiếm",
+    "example_prefix": "Ví dụ:",
+    "movie_example": "“Batman”",
+    "cinema_example": "“CGV Vincom”"
+  },
+  "error": {
+    "generic_message": "Đã có lỗi xảy ra. Vui lòng thử lại."
+  },
+  "no_result": {
+    "title": "Không tìm thấy kết quả cho “{{keyword}}”",
+    "message": "Thử từ khóa khác, viết có dấu, hoặc rút gọn bớt ký tự."
+  },
+  "movie_result_title": "KẾT QUẢ TÌM KIẾM PHIM",
+  "cinema_result_title": "Kết quả tìm kiếm rạp"
+}

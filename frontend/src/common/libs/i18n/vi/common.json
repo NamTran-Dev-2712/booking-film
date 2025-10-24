@@ -1,0 +1,30 @@
+{
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "message": "Có vẻ đường dẫn bạn truy cập không tồn tại hoặc đã bị di chuyển.",
+    "path": "Đường dẫn: {{path}}",
+    "back": "Quay lại",
+    "home": "Về trang chủ",
+    "auto": "Tự chuyển về trang chủ sau {{seconds}}s…"
+  },
+  "forbidden": {
+    "title": "Không có quyền truy cập",
+    "message": "Bạn không có quyền truy cập vào trang này. Vui lòng liên hệ quản trị viên nếu bạn nghĩ đây là lỗi.",
+    "path": "Đường dẫn: {{path}}",
+    "back": "Quay lại trang trước",
+    "home": "Về trang chủ"
+  },
+  "auth": {
+    "requiredTitle": "Yêu cầu đăng nhập",
+    "requiredMessage": "Vui lòng đăng nhập để tiếp tục đặt vé."
+  },
+  "booking": {
+    "checkoutBlockedTitle": "Thiếu thông tin đặt vé",
+    "checkoutBlockedMessage": "Vui lòng chọn suất chiếu và ghế trước khi tới bước thanh toán."
+  },
+  "toast": {
+    "updateError": "Đã xảy ra lỗi khi cập nhật.",
+    "success": "Thành công",
+    "error": "Có lỗi xảy ra"
+  }
+}

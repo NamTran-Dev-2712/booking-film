@@ -1,0 +1,78 @@
+{
+  "tabs": {
+    "nowShowing": "Now Showing",
+    "comingSoon": "Coming Soon",
+    "pricing": "Ticket Prices"
+  },
+
+  "sections": {
+    "nowShowingTitle": "NOW SHOWING",
+    "comingSoonTitle": "COMING SOON"
+  },
+
+  "movieCard": {
+    "ageNote": "For audiences aged {{age}} and above",
+    "genre": "Genre",
+    "duration": "{{minutes}} min",
+    "country": "{{country}}",
+    "subtype": {
+      "dubbing": "DUBBING",
+      "vietsub": "VIETSUB"
+    },
+    "rating": "{{rating}}",
+    "showtime": "Showtime",
+    "noSchedule": "No showtimes available yet"
+  },
+
+  "showtime": {
+    "today": "Today",
+    "seeAll": "See all showtimes",
+    "collapse": "Collapse"
+  },
+
+  "pricing": {
+    "title": "TICKET PRICES",
+    "applyAt": "Applied at {{cinema}}. Prices vary by day.",
+    "formatTabs": {
+      "twoD": "2D",
+      "threeD": "3D"
+    },
+    "table": {
+      "day": "Day",
+      "groups": {
+        "adult": "Adult",
+        "student": "Students-U22-Teachers",
+        "test": "Test Payment",
+        "adultCouple": "Adult Couple"
+      },
+      "weekdays": {
+        "mon": "Monday",
+        "tue": "Tuesday",
+        "wed": "Wednesday",
+        "thu": "Thursday",
+        "fri": "Friday",
+        "sat": "Saturday",
+        "sun": "Sunday"
+      },
+      "priceChip": "{{price}}"
+    },
+    "notes": {
+      "title": "Notes",
+      "items": [
+        "Prices may change according to the cinema’s policy.",
+        "Prices exclude surcharges for couple seats / blockbusters (if any).",
+        "Students/U22/Teacher tickets require valid ID when purchasing/checking tickets."
+      ]
+    }
+  },
+
+  "common": {
+    "units": {
+      "minute": "min",
+      "currency": "₫"
+    },
+    "buttons": {
+      "showtime": "Showtime"
+    }
+  }
+}

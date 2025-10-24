@@ -1,0 +1,50 @@
+{
+  "page": {
+    "titleActor": "Actors",
+    "titleDirector": "Directors",
+    "empty": "No results found",
+    "loading": "Loading..."
+  },
+  "filters": {
+    "country": "Country",
+    "countryPlaceholder": "Select country",
+    "clear": "Clear"
+  },
+  "card": {
+    "nationality": "Nationality: {{country}}",
+    "nationalityUpdating": "Nationality: Updating...",
+    "height": "Height: {{height}} cm",
+    "heightUpdating": "Height: Updating...",
+    "more": "View details"
+  },
+  "detail": {
+    "breadcrumbHome": "Home",
+    "breadcrumbActor": "Actors",
+    "breadcrumbDirector": "Directors",
+    "updating": "Information is being updated",
+    "birthday": "Birthday",
+    "birthdayUpdating": "Updating...",
+    "height": "Height",
+    "heightUpdating": "Updating...",
+    "country": "Nationality",
+    "countryUpdating": "Updating...",
+    "joinedMovies": "Participated movies",
+    "joinedMoviesCount": "{{count}}+",
+    "bookNow": "Book now",
+    "filmListTitle": "Filmography",
+    "hotShowing": "Featured movies now showing",
+    "status": {
+      "active": "ACTIVE",
+      "inactive": "INACTIVE",
+      "updating": "Updating"
+    }
+  },
+  "actions": {
+    "clear": "Clear",
+    "clearFilters": "Clear filters"
+  },
+  "empty": {
+    "noActors": "No matching actors",
+    "hint": "Try changing filters or choose another country."
+  }
+}

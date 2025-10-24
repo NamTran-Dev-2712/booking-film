@@ -1,0 +1,17 @@
+{
+  "empty_keyword": {
+    "title": "Enter a keyword to start searching",
+    "example_prefix": "Example:",
+    "movie_example": "“Batman”",
+    "cinema_example": "“CGV Vincom”"
+  },
+  "error": {
+    "generic_message": "An error occurred. Please try again."
+  },
+  "no_result": {
+    "title": "No results found for “{{keyword}}”",
+    "message": "Try a different keyword, ensure correct spelling, or shorten your query."
+  },
+  "movie_result_title": "MOVIE SEARCH RESULTS",
+  "cinema_result_title": "Cinema Search Results"
+}

@@ -1,0 +1,32 @@
+{
+  "brand": "Eagle Cinema",
+  "tagline": "BE HAPPY, BE A STAR",
+  "language": {
+    "label": "Ngôn ngữ"
+  },
+  "sections": {
+    "account": {
+      "title": "TÀI KHOẢN",
+      "login": "Đăng nhập",
+      "register": "Đăng ký"
+    },
+    "watch": {
+      "title": "XEM PHIM",
+      "now": "Phim đang chiếu",
+      "coming": "Phim sắp chiếu",
+      "all": "Phim tổng hợp"
+    },
+    "about": {
+      "title": "GIỚI THIỆU RẠP",
+      "intro": "Giới thiệu"
+    },
+    "theaters": {
+      "title": "HỆ THỐNG RẠP",
+      "sample1": "Eagle Mỹ Thụy",
+      "sample2": "Eagle Đà Lạt 2 (Lâm Đồng)",
+      "sample3": "Eagle Mỹ Tho (Đồng Tháp 10)"
+    }
+  },
+  "copyright": "© 2025 Eagle Cinema. All rights reserved.",
+  "credit": "Designed & Developed by Trần Nhật Nam, Nguyễn Thành Nam"
+}

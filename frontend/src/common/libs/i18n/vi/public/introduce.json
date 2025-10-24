@@ -1,0 +1,45 @@
+{
+  "story": {
+    "title": "Câu chuyện của chúng tôi",
+    "intro": "Hơn hai thập kỷ qua, Eagle Cinema không ngừng định nghĩa lại trải nghiệm xem phim trên khắp cả nước."
+  },
+  "vision": {
+    "title": "Tầm nhìn & Sứ mệnh",
+    "body": "Chúng tôi tin rằng rạp chiếu không chỉ là giải trí — đó là trải nghiệm kết nối mọi người. Sứ mệnh của Eagle Cinema là mang đến những buổi xem phim cao cấp với công nghệ tối tân, chỗ ngồi thoải mái và dịch vụ xuất sắc.",
+    "bullets": {
+      "premium": "Trải nghiệm phim cao cấp từ năm 2003",
+      "customers": "Hơn 50 triệu khách hàng hài lòng",
+      "latest": "Phim bom tấn mới nhất và điện ảnh độc lập"
+    }
+  },
+  "locations": {
+    "title": "Hệ thống rạp",
+    "openNow": "Đang mở cửa",
+    "viewShowtimes": "Xem lịch chiếu"
+  },
+  "why": {
+    "title": "Vì sao chọn chúng tôi",
+    "subtitle": "Chúng tôi không chỉ chiếu phim — chúng tôi mang đến những trải nghiệm khó quên.",
+    "cards": {
+      "premium": {
+        "title": "Trải nghiệm cao cấp",
+        "desc": "Ghế ngồi sang trọng, màn hình sắc nét và âm thanh vòm sống động cho trải nghiệm tối ưu."
+      },
+      "selection": {
+        "title": "Kho phim đa dạng",
+        "desc": "Từ bom tấn mới nhất đến phim độc lập, đáp ứng mọi gu xem phim."
+      },
+      "booking": {
+        "title": "Đặt vé dễ dàng",
+        "desc": "Hệ thống trực tuyến mượt mà, đặt vé nhanh, bỏ qua hàng chờ."
+      },
+      "offers": {
+        "title": "Ưu đãi độc quyền",
+        "desc": "Giảm giá thành viên, khuyến mãi và chương trình tích điểm hấp dẫn."
+      }
+    }
+  },
+  "testimonials": {
+    "title": "Khách hàng nói gì về chúng tôi"
+  }
+}

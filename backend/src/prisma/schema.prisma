@@ -1,0 +1,506 @@
+generator client {
+  provider = "prisma-client-js"
+  previewFeatures = ["multiSchema"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+  schemas  = ["auth", "content", "booking", "transaction", "public"]
+}
+
+enum Role {
+  USER
+  MANAGER
+  ADMIN
+
+  @@schema("auth")
+}
+
+enum Sex {
+  MALE
+  FEMALE
+
+  @@schema("auth")
+}
+
+enum UserStatus {
+  ACTIVE
+  BANNED
+  DELETED
+
+  @@schema("auth")
+}
+
+enum ParticipantType {
+  ACTOR
+  DIRECTOR
+
+  @@schema("content")
+}
+
+enum MovieStatus {
+  SHOWING
+  COMING
+  INACTIVE
+
+  @@schema("content")
+}
+
+enum MovieType {
+  TWO_D_MOVIE
+  THREE_D_MOVIE
+
+  @@schema("content")
+}
+
+enum SubType {
+  DUBBING
+  VIETSUB
+
+  @@schema("content")
+}
+enum Day {
+  MONDAY
+  TUESDAY
+  WEDNESDAY
+  THURSDAY
+  FRIDAY
+  SATURDAY
+  SUNDAY
+
+  @@schema("booking")
+}
+
+enum SeatType {
+  SINGLE
+  COUPLE
+  UNAVAILABLE
+  @@schema("booking")
+}
+
+
+enum TicketStatus {
+  ACTIVE
+  INACTIVE
+  DELETED
+
+  @@schema("booking")
+}
+
+enum PopcornDrinkType {
+  COMBO
+  DRINK
+  POPCORN
+
+  @@schema("public")
+}
+enum SnackStatus {
+  ACTIVE
+  INACTIVE
+  DELETED
+
+  @@schema("public")
+}
+
+enum TransactionStatus {
+  PENDING
+  SUCCESS
+  EXPIRED      
+  @@schema("transaction")
+}
+
+enum ScheduleStatus {
+  ACTIVE
+  INACTIVE
+
+  @@schema("booking")
+}
+
+
+model User {
+  id           Int           @id @default(autoincrement())
+  role         Role          @default(USER)
+  fullName     String        @db.VarChar(100) @map("full_name")
+  phone        String?       @db.VarChar(15) @unique // Cho phép null nếu đăng ký qua Google
+  email        String        @db.VarChar(255) @unique
+  password     String?       @db.VarChar(60) // Nullable cho tài khoản OAuth
+  avatar       String?       @db.VarChar(255)
+  publicId     String?       @db.VarChar(255) @map("public_id")
+  birthday     DateTime?
+  sex          Sex?
+  status       UserStatus    @default(ACTIVE)
+  reset_token   String?       @db.VarChar(255) @unique // reset password token
+  reset_token_expiry DateTime?
+  createdAt    DateTime      @default(now()) @map("created_at")
+  updatedAt    DateTime      @default(now()) @updatedAt @map("updated_at")
+
+  cinemas      Cinema[]
+  transactions Transaction[]
+
+  @@map("users")
+  @@schema("auth")
+}
+
+
+model Manufacturer {
+  id        Int      @id @default(autoincrement())
+  name      String   @db.VarChar(100) @unique
+  slug      String   @db.VarChar(150) @unique
+  isDeleted Boolean  @default(false) @map("is_deleted")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @default(now()) @updatedAt @map("updated_at")
+  movies    Movie[]
+
+  @@map("manufacturers")
+  @@schema("content")
+}
+
+model Category {
+  id        Int             @id @default(autoincrement())
+  nameVi      String          @db.VarChar(100) @unique @map("name_vi")
+  nameEn      String          @db.VarChar(100) @unique @map("name_en")
+  slugVi      String          @db.VarChar(150) @unique @map("slug_vi")
+  slugEn      String          @db.VarChar(150) @unique @map("slug_en")
+  isDeleted Boolean         @default(false) @map("is_deleted")
+  createdAt DateTime        @default(now()) @map("created_at")
+  updatedAt DateTime        @default(now()) @updatedAt @map("updated_at")
+  movies    MovieCategory[]
+
+  @@map("categories")
+  @@schema("content")
+}
+
+model Participant {
+  id        Int                @id @default(autoincrement())
+  name      String             @db.VarChar(100)
+  slug      String             @db.VarChar(150) @unique
+  birthday  DateTime?
+  height    Int?
+  countryCode String? @db.VarChar(100) @map("country_code")
+  country   String?             @db.VarChar(100)
+  avatar    String?            @db.VarChar(255)
+  publicId  String?            @db.VarChar(255) @map("public_id")
+  biography String?            @db.VarChar(1000)
+  type      ParticipantType
+  isDeleted Boolean          @default(false) @map("is_deleted")
+  createdAt DateTime           @default(now()) @map("created_at")
+  updatedAt DateTime           @default(now()) @updatedAt @map("updated_at")
+  movies    MovieParticipant[]
+
+  @@map("participants")
+  @@schema("content")
+}
+
+model Movie {
+  id             Int                @id @default(autoincrement())
+  titleVi          String             @db.VarChar(100) @map("title_vi")
+  titleEn          String             @db.VarChar(100) @map("title_en")
+  slugVi           String             @db.VarChar(150) @unique @map("slug_vi")
+  slugEn           String             @db.VarChar(150) @unique @map("slug_en")
+  descriptionVi    String?             @db.VarChar(2000) @map("description_vi")
+  descriptionEn    String?            @db.VarChar(2000) @map("description_en")
+  thumbnail      String             @db.VarChar(255) @default("")
+  publicId       String?            @db.VarChar(255) @map("public_id")
+  premiereDate   DateTime?           @map("premiere_date")
+  duration       Int? // in minutes
+  rating         Float              @default(0)
+  voteCount      Int                @default(0) @map("vote_count")
+  country        String?             @db.VarChar(100)
+  countryCode    String?             @db.VarChar(100) @map("country_code")
+  ageCondition   Int?                @default(0) @map("age_condition")
+  movieType      MovieType          @default(TWO_D_MOVIE) @map("movie_type")
+  subType        SubType            @default(DUBBING) @map("sub_type")
+  status         MovieStatus        @default(INACTIVE)
+  trailerLink    String?             @db.VarChar(255) @default("")
+  isDeleted      Boolean             @default(false) @map("is_deleted")
+  manufacturer   Manufacturer?       @relation(fields: [manufacturerId], references: [id])
+  manufacturerId Int?                @map("manufacturer_id")
+  categories     MovieCategory[]
+  participants   MovieParticipant[]
+  schedules      Schedule[]
+  movieSnapshot      MovieSnapShot[]
+  version String?
+  createdAt      DateTime           @default(now()) @map("created_at")
+  updatedAt      DateTime           @default(now()) @updatedAt @map("updated_at")
+
+  @@map("movies")
+  @@schema("content")
+}
+model MovieSnapShot {
+  id             Int                @id @default(autoincrement())
+  titleVi          String             @db.VarChar(100) @map("title_vi")
+  titleEn          String             @db.VarChar(100) @map("title_en")
+  slugVi           String             @db.VarChar(150)  @map("slug_vi")
+  slugEn           String             @db.VarChar(150)  @map("slug_en")
+  descriptionVi    String?             @db.VarChar(2000) @map("description_vi")
+  descriptionEn    String?            @db.VarChar(2000) @map("description_en")
+  thumbnail      String             @db.VarChar(255) @default("")
+  premiereDate   DateTime?           @map("premiere_date")
+  duration       Int? // in minutes
+  country        String?             @db.VarChar(100)
+  countryCode    String?             @db.VarChar(100) @map("country_code")
+  ageCondition   Int?                @default(0) @map("age_condition")
+  movieType      MovieType          @default(TWO_D_MOVIE) @map("movie_type")
+  subType        SubType            @default(DUBBING) @map("sub_type")
+  version String 
+  createdAt      DateTime           @default(now()) @map("created_at")
+  updatedAt      DateTime           @default(now()) @updatedAt @map("updated_at")
+  movieId Int?                @map("movie_id")
+  movie   Movie?       @relation(fields: [movieId], references: [id])
+  transactions        Transaction[]
+  
+  @@unique([movieId, version], name: "movieId_version")
+  @@map("movie_snapshot")
+  @@schema("content")
+}
+
+model MovieCategory {
+  id         Int      @id @default(autoincrement())
+  category   Category @relation(fields: [categoryId], references: [id])
+  categoryId Int      @map("category_id")
+  movie      Movie    @relation(fields: [movieId], references: [id])
+  movieId    Int      @map("movie_id")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @default(now()) @updatedAt @map("updated_at")
+
+  @@map("movie_categories")
+  @@schema("content")
+}
+
+model MovieParticipant {
+  id            Int         @id @default(autoincrement())
+  participant   Participant @relation(fields: [participantId], references: [id])
+  participantId Int         @map("participant_id")
+  movie         Movie       @relation(fields: [movieId], references: [id])
+  movieId       Int         @map("movie_id")
+  role          ParticipantType
+  createdAt     DateTime    @default(now()) @map("created_at")
+  updatedAt     DateTime    @default(now()) @updatedAt @map("updated_at")
+
+  @@map("movie_participants")
+  @@schema("content")
+}
+
+model Cinema {
+  id            Int           @id @default(autoincrement())
+  name          String        @db.VarChar(100)
+  slug String             @db.VarChar(150) @unique
+  province      String        @db.VarChar(100)
+  ward          String        @db.VarChar(100)
+  addressDetail String        @db.VarChar(255) @map("address_detail")
+  user          User          @relation(fields: [userId], references: [id])
+  userId        Int           @map("user_id")
+  image      String             @db.VarChar(255) @default("")
+  publicId       String?            @db.VarChar(255) @map("public_id")
+  isActive Boolean @default(false) @map("is_active")
+  theaters      Theater[]
+  snacks        SnackCinema[]
+  schedules     Schedule[]
+  tickets     Ticket[]
+  createdAt     DateTime      @default(now()) @map("created_at")
+  updatedAt     DateTime      @default(now()) @updatedAt @map("updated_at")
+
+  @@map("cinemas")
+  @@schema("booking")
+}
+
+model Theater {
+  id         Int        @id @default(autoincrement())
+  name       String     @db.VarChar(100)
+  cinema     Cinema     @relation(fields: [cinemaId], references: [id])
+  cinemaId   Int        @map("cinema_id")
+  rows       Int
+  columns    Int
+  totalSeats Int        @map("total_seats")
+  totalSeatMaintain Int @default(0) @map("total_seat_maintain")
+  isDeleted  Boolean    @default(false) @map("is_deleted")
+  seats      Seat[]
+  schedules  Schedule[]
+  createdAt  DateTime   @default(now()) @map("created_at")
+  updatedAt  DateTime   @default(now()) @updatedAt @map("updated_at")
+
+  @@map("theaters")
+  @@schema("booking")
+}
+
+model Seat {
+  id         Int                 @id @default(autoincrement())
+  theater    Theater             @relation(fields: [theaterId], references: [id])
+  theaterId  Int                 @map("movie_theater_id")
+  name       String              @db.VarChar(50)
+  row        Int
+  column     Int
+  isMaintain Boolean             @default(false) @map("is_maintain")
+  isCenter   Boolean             @default(false) @map("is_center")
+  type       SeatType
+  tickets    TransactionTicket[]
+  seatBookedSchedules    SeatBookedSchedule[]
+  createdAt  DateTime            @default(now()) @map("created_at")
+  updatedAt  DateTime            @default(now()) @updatedAt @map("updated_at")
+
+  @@map("seats")
+  @@schema("booking")
+}
+
+model Ticket {
+  id           Int                 @id @default(autoincrement())
+  name         String              @db.VarChar(100)
+  seatType     SeatType            @map("seat_type")
+  movieType     MovieType            @map("movie_type")
+  price        Decimal
+  status TicketStatus
+  cinemaId Int?                @map("cinema_id")
+  cinema   Cinema?       @relation(fields: [cinemaId], references: [id])
+  ticketSchedule TicketSchedule[]
+  createdAt    DateTime            @default(now()) @map("created_at")
+  updatedAt    DateTime            @default(now()) @updatedAt @map("updated_at")
+
+  @@map("tickets")
+  @@schema("booking")
+}
+
+model TicketSchedule {
+  id  Int @id @default(autoincrement())
+  ticketId Int?                @map("ticket_id")
+  ticket   Ticket?       @relation(fields: [ticketId], references: [id])
+  price Decimal
+  day Day
+  @@map("ticket_schedule")
+  @@schema("booking")
+}
+
+model Snack {
+  id           Int                @id @default(autoincrement())
+  name         String             @db.VarChar(100)
+  thumbnail    String             @db.VarChar(255)
+  publicId     String?            @db.VarChar(255) @map("public_id")
+  description  String?            @db.VarChar(500)
+  isDeleted Boolean @default(false) @map("is_deleted") 
+  price        Decimal
+  type         PopcornDrinkType
+  cinemas      SnackCinema[]
+  transactions TransactionSnack[]
+  createdAt    DateTime           @default(now()) @map("created_at")
+  updatedAt    DateTime           @default(now()) @updatedAt @map("updated_at")
+
+  @@map("snacks")
+  @@schema("public")
+}
+
+model SnackCinema {
+  id        Int      @id @default(autoincrement())
+  status SnackStatus
+  cinema    Cinema   @relation(fields: [cinemaId], references: [id])
+  cinemaId  Int      @map("cinema_id")
+  snack     Snack    @relation(fields: [snackId], references: [id])
+  snackId   Int      @map("snack_id")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @default(now()) @updatedAt @map("updated_at")
+
+ @@unique([cinemaId, snackId])    
+  @@map("snack_cinemas")
+  @@schema("public")
+}
+
+model Schedule {
+  id           Int           @id @default(autoincrement())
+  totalSeat Int @map("total_seat")
+  totalSeatBooked Int @default(0) @map("total_seat_booked")
+  isFull Boolean @default(false) @map("is_full")
+  isDelete Boolean @default(false) @map("is_delete")
+  status ScheduleStatus @default(INACTIVE)
+  cinema       Cinema        @relation(fields: [cinemaId], references: [id])
+  cinemaId     Int           @map("cinema_id")
+  theater      Theater       @relation(fields: [theaterId], references: [id])
+  theaterId    Int           @map("movie_theater_id")
+  movie        Movie         @relation(fields: [movieId], references: [id])
+  movieId      Int           @map("movie_id")
+  releaseDateTime  DateTime      @map("release_date_time") @db.Timestamp(6)
+  dateVn        String             @db.VarChar(100) @map("date_vn")
+  transactions Transaction[]
+  seatBookedSchedules SeatBookedSchedule[]
+  createdAt    DateTime      @default(now()) @map("created_at")
+  updatedAt    DateTime      @default(now()) @updatedAt @map("updated_at")
+
+  @@map("schedules")
+  @@schema("booking")
+}
+
+model SeatBookedSchedule {
+  id           Int           @id @default(autoincrement())
+  schedule        Schedule         @relation(fields: [scheduleId], references: [id])
+  scheduleId      Int           @map("schedule_id")
+  seat        Seat         @relation(fields: [seatId], references: [id])
+  seatId      Int           @map("seat_id")
+
+ @@unique([scheduleId, seatId], name: "uniq_schedule_seat")
+  @@map("seat_booked_schedule")
+  @@schema("booking")
+}
+
+model SeatHold {
+  id             Int      @id @default(autoincrement())
+  scheduleId     Int
+  seatId         Int
+  transactionId  Int
+  expiresAt      DateTime
+
+  @@unique([scheduleId, seatId], name: "uniq_hold_schedule_seat")
+  @@index([expiresAt])
+  @@map("seat_holds")
+  @@schema("transaction")
+}
+
+model Transaction {
+  id          Int                 @id @default(autoincrement())
+  orderCode   BigInt              @unique @map("order_code")
+  movieSnapshot        MovieSnapShot         @relation(fields: [movieSnapshotId], references: [id])
+  movieSnapshotId      Int           @map("movie_snapshot_id") 
+  user        User                @relation(fields: [userId], references: [id])
+  userId      Int                 @map("user_id")
+  schedule    Schedule            @relation(fields: [scheduleId], references: [id])
+  scheduleId  Int                 @map("schedule_id")
+  totalTicket Int                 @map("total_ticket")
+  totalPrice  Decimal             @map("total_price")
+  status      TransactionStatus   @default(PENDING)
+  revision      Int                 @default(0)       
+  holdExpiresAt DateTime?  
+  tickets     TransactionTicket[]
+  snacks      TransactionSnack[]
+  createdAt   DateTime            @default(now()) @map("created_at")
+  updatedAt   DateTime            @default(now()) @updatedAt @map("updated_at")
+
+  @@map("transactions")
+  @@schema("transaction")
+}
+
+model TransactionTicket {
+  id            Int         @id @default(autoincrement())
+  transaction   Transaction @relation(fields: [transactionId], references: [id])
+  transactionId Int         @map("transaction_id")
+  price Decimal
+  movieType MovieType
+  seat          Seat        @relation(fields: [seatId], references: [id])
+  seatId        Int         @map("seat_id")
+  createdAt     DateTime    @default(now()) @map("created_at")
+  updatedAt     DateTime    @default(now()) @updatedAt @map("updated_at")
+
+  @@map("transaction_tickets")
+  @@schema("transaction")
+}
+
+model TransactionSnack {
+  id            Int         @id @default(autoincrement())
+  transaction   Transaction @relation(fields: [transactionId], references: [id])
+  transactionId Int         @map("transaction_id")
+  snack         Snack       @relation(fields: [snackId], references: [id])
+  snackId       Int         @map("snack_id")
+  quantity      Int
+  totalPrice    Decimal     @map("total_price")
+  createdAt     DateTime    @default(now()) @map("created_at")
+  updatedAt     DateTime    @default(now()) @updatedAt @map("updated_at")
+
+  @@map("transaction_snacks")
+  @@schema("transaction")
+}
